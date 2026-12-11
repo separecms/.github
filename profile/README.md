@@ -14,6 +14,7 @@
   <a href="https://separe.dev/docs"><strong>Documentation</strong></a> ·
   <a href="https://github.com/separecms/separe/blob/main/docs/getting-started/quick-start.md"><strong>Quick start</strong></a> ·
   <a href="https://github.com/separecms/separe/blob/main/CHANGELOG.md"><strong>Changelog</strong></a> ·
+  <a href="https://x.com/separecms"><strong>X</strong></a> ·
   <a href="mailto:separe@separe.dev"><strong>Contact</strong></a>
 </p>
 
@@ -93,6 +94,7 @@ Every feature, with links to its docs: [Features](https://github.com/separecms/s
 
 - **Bugs and ideas:** [open an issue](https://github.com/separecms/separe/issues/new/choose).
 - **Questions and feedback:** [separe@separe.dev](mailto:separe@separe.dev).
+- **News and releases:** follow [@separecms on X](https://x.com/separecms).
 - **Security reports:** privately, as [SECURITY.md](https://github.com/separecms/separe/blob/main/SECURITY.md) describes. Never in a public issue.
 - **Contributing:** [CONTRIBUTING.md](https://github.com/separecms/separe/blob/main/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/separecms/separe/blob/main/CODE_OF_CONDUCT.md).
 
